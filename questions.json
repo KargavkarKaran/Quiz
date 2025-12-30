@@ -1,0 +1,26 @@
+{
+  "Python Basics": [
+    {
+      "question": "What is the output of print(2 ** 3)?",
+      "options": ["5", "6", "8", "9"],
+      "answer": 3
+    },
+    {
+      "question": "Which keyword is used to define a function?",
+      "options": ["func", "define", "def", "function"],
+      "answer": 3
+    }
+  ],
+  "General Knowledge": [
+    {
+      "question": "Capital of India?",
+      "options": ["Mumbai", "New Delhi", "Chennai", "Kolkata"],
+      "answer": 2
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Earth", "Mars", "Jupiter", "Venus"],
+      "answer": 2
+    }
+  ]
+}
